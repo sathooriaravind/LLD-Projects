@@ -84,6 +84,14 @@ Test coverage includes:
 
 ---
 
+## Planned Improvements
+
+- [ ] **Best-fit spot allocation** — currently assigns the first available spot regardless of size; should prefer the smallest compatible spot to avoid wasting larger spots on smaller vehicles
+- [ ] **Custom exceptions** — replace raw `RuntimeException` with typed exceptions like `ParkingFullException`
+- [ ] **`toString()` on `ParkingTicket` and `Vehicle`** — for readable logging and debugging
+
+---
+
 ## Tech Stack
 
 - Java 21
